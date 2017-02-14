@@ -9,6 +9,8 @@ Puis on créer une nouvelle branche.
 
 ## Forms validation
 
+Ajouter un champ "author" aux model Todo ainsi qu'à la vue du component correspondant
+
 ## LocalStorage
 
 ## API RESTFull
