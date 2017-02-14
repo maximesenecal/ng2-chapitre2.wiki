@@ -6,3 +6,11 @@ Télécharger la release du chapitre précédent [ici](http://vps351058.ovh.net/
 Ensuite, on initialise git via la commande `git init`
 
 Puis on créer une nouvelle branche.
+
+## Forms validation
+
+## LocalStorage
+
+## API RESTFull
+
+## Route
