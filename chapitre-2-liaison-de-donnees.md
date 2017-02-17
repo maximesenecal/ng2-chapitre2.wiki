@@ -11,7 +11,7 @@ Puis on créer une nouvelle branche.
 
 ## Model driven
 
-```JavaScript
+```javascript
 // src/app/app.module.ts
 ...
 import { ReactiveFormsModule } from '@angular/forms';
@@ -26,7 +26,7 @@ bootstrap: [TodoComponent]
 ...
 ```
 
-```JavaScript
+```javascript
 // src/app/todo/todo.component.ts
   export class Todo {
     id:number;
@@ -36,7 +36,7 @@ bootstrap: [TodoComponent]
   }
 ```
 
-```JavaScript
+```javascript
 // src/app/todo/todo.component.ts
 import { FormGroup, FormBuilder, Validators } from '@angular/forms';
 
@@ -111,7 +111,7 @@ buildForm(): void{
 
 ```
 
-``` JavaScript
+``` javascript
 <form [formGroup]="todoForm" (ngSubmit)="onSubmit()">
  <md-input-container [dividerColor]="(todoForm.controls.title.errors && todoForm.controls.title.touched) ? 'accent' : null" class='full-width'>
    <input md-input type="text" placeholder="Que voulez-vous faire ?"
@@ -139,7 +139,7 @@ Afin de sauvegarder nos données, nous allons utiliser le [localStorage](https:/
 `npm install --save angular2-cool-storage`
 
 
-```JavaScript
+```javascript
 // app.module.ts
 ...
 import { CoolStorageModule } from 'angular2-cool-storage';
@@ -156,7 +156,7 @@ import { CoolStorageModule } from 'angular2-cool-storage';
 })
 export class AppModule { }
 ```
-```JavaScript
+```javascript
 // todo.service.ts
 ...
 import { CoolLocalStorage } from 'angular2-cool-storage';
@@ -190,7 +190,7 @@ addTodo(todo: Todo): TodoDataService {
 ```
 
 ## API RESTFul (Http)
-``` JavaScript
+``` javascript
 //src/app/app.module.ts
 ...
 import { ReactiveFormsModule } from '@angular/forms';
@@ -207,7 +207,7 @@ imports: [
 
 ```
 
-```JavaScript
+```javascript
 // src/app/todo/todo-data.service.ts
 
 import { Http, Response, Headers } from '@angular/http';
@@ -252,7 +252,7 @@ getTodos() {
 ```
 
 
-```JavaScript
+```javascript
 
   todos:Todo[] = [];
 
